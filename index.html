@@ -21,6 +21,7 @@
         main {
             position: relative;
             display: grid;
+            width: 100%;
             min-height: 100vh;
             min-height: 100svh;
             aspect-ratio: 16 / 9;
@@ -28,6 +29,12 @@
             place-items: center;
             overflow: hidden;
             isolation: isolate;
+        }
+
+        @media (max-width: 700px) {
+            main {
+                aspect-ratio: auto;
+            }
         }
 
         main::before {
@@ -45,13 +52,19 @@
             text-align: center;
             text-shadow: 0 2px 12px rgb(0 0 0 / 45%);
         }
+
+        h2 {
+            margin: 0;
+            padding: 0 1rem;
+            text-align: center;
+        }
     </style>
 </head>
 <body>
     <main>
         <h1>Bienvenido gng</h1>
         <h2>Bienvenido a la EnzofichaBulto Gang</h2>
-        <a style="color: #fff; text-decoration: underline;" href="https://discord.gg/gZjhadVRgJ" target="_blank">UNETE A NUESTRO DISCORD AQUI</a>
+        <a style="color: #fff; text-decoration: underline;" href="https://discord.gg/gZjhadVRgJ" target="_blank">UNTETE A NUESTRO DISCORD AQUI</a>
     </main>
 </body>
 </html>
